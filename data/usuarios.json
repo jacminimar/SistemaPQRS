@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "usuario": "admin",
+    "email": "admin@pqrs.com",
+    "password": "sha256:bedbad2c",
+    "nombre": "Administrador",
+    "rol": "admin",
+    "createdAt": "2026-08-09T00:43:51.191Z"
+  },
+  {
+    "id": 2,
+    "usuario": "cliente",
+    "email": "cliente@pqrs.com",
+    "password": "sha256:beb3b12f",
+    "nombre": "Cliente Demo",
+    "rol": "usuario",
+    "createdAt": "2026-08-09T00:43:51.192Z"
+  },
+  {
+    "id": 3,
+    "tpd": 1,
+    "identificacion": "10000201",
+    "primerApellido": "Restrepo",
+    "segundoApellido": "Velez",
+    "primerNombre": "Jose",
+    "segundoNombre": "Alberto",
+    "fechaNacimiento": "1990-05-13",
+    "sexo": "M",
+    "activo": "S",
+    "nombre": "Jose Alberto Restrepo Velez",
+    "createdAt": "2026-08-09T00:43:51.222Z",
+    "rol": "usuario"
+  }
+]

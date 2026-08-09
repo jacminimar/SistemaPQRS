@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+.classpath
+.project
+.settings/
+.gradle
+build/
+
+# PHP
+vendor/
+.composer.lock
+composer.lock
+
+# IDE y Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Node (si usas herramientas de build)
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# Base de datos
+*.sql
+database.log
+*.sqlite
+*.db
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Videos (son pesados)
+*.mp4
+*.avi
+*.mov
+
+# IDE generado
+*.iml

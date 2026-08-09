@@ -1,0 +1,12 @@
+import db from './server/db.js';
+const conn = await db.getConnection();
+const [rows] = await conn.query("SELECT IDUSUARIO, nombreUsuario, IDACCESO, CARGOEMPLEADO FROM fundusuariosbd WHERE nombreUsuario LIKE 'admin_test%' OR nombreUsuario LIKE 'admin_test_dbg%'");
+console.log('TEST_FBD:', JSON.stringify(rows));
+const [pers] = await conn.query("SELECT CODIGOUSUARIO, IDENTIFICACION FROM fundusuario f WHERE EXISTS (SELECT 1 FROM fundusuariosbd u WHERE u.consecutivo_persona=f.CODIGOUSUARIO AND (u.nombreUsuario LIKE 'admin_test%' OR u.nombreUsuario LIKE 'admin_test_dbg%'))");
+console.log('TEST_PU:', JSON.stringify(pers));
+const [dangle] = await conn.query("SELECT CODIGOUSUARIO, IDENTIFICACION, PRIMERNOMBRE FROM fundusuario f WHERE NOT EXISTS (SELECT 1 FROM fundusuariosbd u WHERE u.consecutivo_persona=f.CODIGOUSUARIO)");
+console.log('DANGLING:', JSON.stringify(dangle));
+const [maxr] = await conn.query("SELECT IFNULL(MAX(CODIGOUSUARIO),0) AS m FROM fundusuario");
+console.log('MAX_COD:', JSON.stringify(maxr));
+conn.release();
+process.exit(0);
